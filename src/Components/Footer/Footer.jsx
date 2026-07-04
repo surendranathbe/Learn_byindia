@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import logoImg from '../../assets/learn_byindia.png';
 import './Footer.css';
 
 export default function Footer() {
@@ -22,17 +23,7 @@ export default function Footer() {
           {/* About Column */}
           <div className="footer-col-about">
             <Link to="/" className="footer-logo">
-              <svg className="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="url(#footer-logo-grad)" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M2 17L12 22L22 17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M2 12L12 17L22 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                <defs>
-                  <linearGradient id="footer-logo-grad" x1="2" y1="2" x2="22" y2="12" gradientUnits="userSpaceOnUse">
-                    <stop stopColor="#4f46e5" />
-                    <stop offset="1" stopColor="#0ea5e9" />
-                  </linearGradient>
-                </defs>
-              </svg>
+              <img src={logoImg} className="logo-icon" alt="LearnBy India Logo" />
               <span className="logo-text">LearnBy <span className="logo-accent" style={{
                 background: 'linear-gradient(135deg, #a5b4fc, #38bdf8)',
                 WebkitBackgroundClip: 'text',
